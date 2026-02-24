@@ -1,0 +1,30 @@
+{
+  "name": "dealsmart-pm-bot",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@linear/sdk": "^29.0.0",
+    "@octokit/rest": "^21.1.0",
+    "@slack/web-api": "^7.8.0",
+    "@vercel/functions": "^2.0.0",
+    "@vercel/kv": "^3.0.0",
+    "nanoid": "^5.1.0",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}

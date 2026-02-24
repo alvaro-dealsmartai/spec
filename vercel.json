@@ -1,0 +1,16 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/stale",
+      "schedule": "0 */6 * * *"
+    }
+  ],
+  "functions": {
+    "src/app/api/slack/events/route.ts": {
+      "maxDuration": 120
+    },
+    "src/app/api/ai/**/*.ts": {
+      "maxDuration": 120
+    }
+  }
+}
